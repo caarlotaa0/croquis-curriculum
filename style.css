@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+  border: 1px solid black;
+  padding: 16px;
+}
+
+/* TABS */
+.tabs {
+  display: flex;
+  gap: 16px;
+}
+
+.tab {
+  border: 1px solid black;
+  padding: 8px 16px;
+  text-decoration: none;
+  color: black;
+}
+
+.tab.active {
+  background-color: #ddd;
+}
+
+/* MAIN */
+.main {
+  border: 1px solid black;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* SECTIONS */
+.main section {
+  border: 1px dashed black;
+  padding: 16px;
+}
+
+/* FOOTER */
+.footer {
+  border: 1px solid black;
+  padding: 16px;
+  text-align: center;
+}
+
+/* RESPONSIVE MINIMO */
+@media (max-width: 768px) {
+  .tabs {
+    flex-wrap: wrap;
+  }
+}
